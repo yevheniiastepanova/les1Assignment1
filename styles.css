@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #111;
+  background-color: #fff;
+}
+
+.site-header, .site-footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+.site-header h1 {
+  font-size: 1.5rem;
+  font-weight: normal;
+  margin: 0.2rem 0;
+}
+
+.site-header .name {
+  font-family: 'Poppins', 'Helvetica Neue', sans-serif; /* современный, тонкий шрифт */
+  font-weight: 300;      /* тонкий */
+  font-size: 2rem;       /* крупнее, чем заголовок */
+  margin: 0;
+  letter-spacing: 1px;   /* небольшое расстояние между буквами */
+  color: #fff;           /* белый цвет */
+}
+
+.navbar {
+  background-color: #000;   /* Черный фон для меню */
+  padding: 0.5rem 0;
+}
+
+.navbar ul {
+  list-style: none;         /* Убираем маркеры */
+  margin: 0;
+  padding: 0;
+  display: flex;            /* В ряд */
+  justify-content: center;  /* По центру */
+  gap: 2rem;                /* Расстояние между пунктами */
+}
+
+.navbar li {
+  margin: 0;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  display: inline-block;
+}
+
+.navbar a:hover,
+.navbar a:focus {
+  color: #ccc;
+  text-decoration: underline;
+}
+
+.content {
+  padding: 2rem;
+}
+
+.section-light {
+  background-color: #fff;
+  padding: 2rem;
+}
+
+.section-dark {
+  background-color: #f4f4f4;
+  padding: 2rem;
+}
+
+.divider {
+  height: 4px;
+  background-color: #000;
+  margin: 2rem 0;
+}
+
+.facts-list, .section-dark ul {
+  list-style: square inside;
+  padding-left: 1rem;
+}
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* расстояние между фото и текстом */
+  padding: 2rem 0;
+}
+
+.about-photo {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+.facts-list {
+  list-style: square inside;
+  padding-left: 1rem;
+  color: #111;
+}
